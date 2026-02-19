@@ -16,5 +16,10 @@ namespace WindowsFormsAppAzilZaZivotinje
         {
             InitializeComponent();
         }
+
+        private void FrmPocetna_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
