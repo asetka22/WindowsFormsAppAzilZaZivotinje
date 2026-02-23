@@ -104,10 +104,10 @@
             this.label1.BackColor = System.Drawing.Color.Transparent;
             this.label1.Cursor = System.Windows.Forms.Cursors.AppStarting;
             this.label1.Font = new System.Drawing.Font("Sans Serif Collection", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(470, 8);
+            this.label1.Location = new System.Drawing.Point(394, 20);
             this.label1.Margin = new System.Windows.Forms.Padding(3, 0, 3, 10);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(278, 91);
+            this.label1.Size = new System.Drawing.Size(453, 67);
             this.label1.TabIndex = 6;
             this.label1.Text = "AZIL ZA ŽIVOTINJE";
             // 
