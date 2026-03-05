@@ -85,6 +85,7 @@
     <Compile Include="Udomi.Designer.cs">
       <DependentUpon>Udomi.cs</DependentUpon>
     </Compile>
+    <Compile Include="Zivotinja.cs" />
     <EmbeddedResource Include="Filtriranje.resx">
       <DependentUpon>Filtriranje.cs</DependentUpon>
     </EmbeddedResource>

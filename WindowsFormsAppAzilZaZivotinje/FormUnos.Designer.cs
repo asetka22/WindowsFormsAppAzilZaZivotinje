@@ -91,6 +91,7 @@
             this.textBox1.Name = "textBox1";
             this.textBox1.Size = new System.Drawing.Size(100, 20);
             this.textBox1.TabIndex = 3;
+            this.textBox1.Text = " ";
             // 
             // textBox2
             // 
@@ -230,7 +231,7 @@
             // 
             // pictureBox1
             // 
-            this.pictureBox1.Location = new System.Drawing.Point(451, 93);
+            this.pictureBox1.Location = new System.Drawing.Point(452, 93);
             this.pictureBox1.Name = "pictureBox1";
             this.pictureBox1.Size = new System.Drawing.Size(260, 226);
             this.pictureBox1.TabIndex = 18;
@@ -245,6 +246,7 @@
             this.button2.TabIndex = 20;
             this.button2.Text = "Spremi";
             this.button2.UseVisualStyleBackColor = true;
+            this.button2.Click += new System.EventHandler(this.button2_Click);
             // 
             // FormUnos
             // 
@@ -274,6 +276,7 @@
             this.Controls.Add(this.label1);
             this.Name = "FormUnos";
             this.Text = "FormUnos";
+            this.Load += new System.EventHandler(this.FormUnos_Load);
             ((System.ComponentModel.ISupportInitialize)(this.numericUpDown1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
