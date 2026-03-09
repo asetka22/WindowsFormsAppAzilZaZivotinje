@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement.TaskbarClock;
 
 namespace WindowsFormsAppAzilZaZivotinje
 {
@@ -31,7 +32,7 @@ namespace WindowsFormsAppAzilZaZivotinje
                 nova.Ime = textBox3.Text;
                 nova.Vrsta = textBox2.Text;
                 nova.Pasmina = textBox1.Text;
-                if(checkBox1.Checked==true)
+                if (checkBox1.Checked == true)
                 {
                     nova.Spol = "M";
                 }
@@ -40,8 +41,13 @@ namespace WindowsFormsAppAzilZaZivotinje
                     nova.Spol = "Ž";
                 }
                 nova.Dob = (int)numericUpDown1.Value;
-                nova.Status 
+                nova.Status = ""; 
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error: " + ex.Message);
             }
         }
     }
 }
+

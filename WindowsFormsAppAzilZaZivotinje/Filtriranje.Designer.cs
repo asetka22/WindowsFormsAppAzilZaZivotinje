@@ -83,6 +83,7 @@
             this.Controls.Add(this.comboBox1);
             this.Name = "Filtriranje";
             this.Text = "Filtriranje";
+            this.Load += new System.EventHandler(this.Filtriranje_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 

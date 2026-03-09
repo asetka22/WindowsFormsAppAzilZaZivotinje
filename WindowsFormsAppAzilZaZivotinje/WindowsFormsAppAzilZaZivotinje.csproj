@@ -65,6 +65,7 @@
     <Compile Include="FormUnos.Designer.cs">
       <DependentUpon>FormUnos.cs</DependentUpon>
     </Compile>
+    <Compile Include="Podaci.cs" />
     <Compile Include="PregledZivotinja.cs">
       <SubType>Form</SubType>
     </Compile>

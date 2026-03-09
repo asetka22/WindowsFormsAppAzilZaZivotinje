@@ -140,6 +140,7 @@
             this.Controls.Add(this.label1);
             this.Name = "Udomi";
             this.Text = "Udomi";
+            this.Load += new System.EventHandler(this.Udomi_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 
