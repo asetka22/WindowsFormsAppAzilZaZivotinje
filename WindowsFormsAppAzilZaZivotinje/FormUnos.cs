@@ -32,16 +32,25 @@ namespace WindowsFormsAppAzilZaZivotinje
                 nova.Ime = textBox3.Text;
                 nova.Vrsta = textBox2.Text;
                 nova.Pasmina = textBox1.Text;
-                if (checkBox1.Checked == true)
-                {
-                    nova.Spol = "M";
-                }
-                else
-                {
-                    nova.Spol = "Ž";
-                }
+                nova.Spol = checkBox1.Checked ? "M" : "Ž";
                 nova.Dob = (int)numericUpDown1.Value;
-                nova.Status = ""; 
+
+                nova.Status = "U azilu";
+                nova.PutanjaSlike = "";
+                nova.DatumDolaska = DateTime.Now;
+                nova.DatumUdomljavanja = "";
+                nova.Cijepljen = false;
+                nova.Kastriran = false;
+                nova.Napomena = "";
+                nova.Udomitelj = "";
+                nova.Kontakt = "";
+
+                var lista = Podaci.UcitajZivotinje();
+                lista.Add(nova);
+                Podaci.SpremiZivotinje(lista);
+
+                MessageBox.Show("Životinja je spremljena.", "Uspjeh", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                this.Close();
             }
             catch (Exception ex)
             {

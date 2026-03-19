@@ -72,6 +72,7 @@
             this.Controls.Add(this.Zapisi);
             this.Name = "PregledZivotinja";
             this.Text = "PregledZivotinja";
+           
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
