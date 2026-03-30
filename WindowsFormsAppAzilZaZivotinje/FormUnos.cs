@@ -57,6 +57,20 @@ namespace WindowsFormsAppAzilZaZivotinje
                 MessageBox.Show("Error: " + ex.Message);
             }
         }
+
+        private void pictureBox1_Click(object sender, EventArgs e)
+        {
+            openFileDialog1.ShowDialog();
+            pictureBox1.Load(openFileDialog1.FileName);
+
+        }
+
+        private void pictureBox1_Click_1(object sender, EventArgs e)
+        {
+
+        }
+
     }
+
 }
 

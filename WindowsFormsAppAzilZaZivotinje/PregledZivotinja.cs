@@ -45,5 +45,11 @@ namespace WindowsFormsAppAzilZaZivotinje
                 pictureBox1.Image = null;
             }
         }
+
+        private void PregledZivotinja_Load_1(object sender, EventArgs e)
+        {
+
+        }
     }
+
 }
